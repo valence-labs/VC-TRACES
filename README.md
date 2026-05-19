@@ -2,6 +2,9 @@
 
 A dataset of structured mechanistic reasoning traces for virtual cell reasoning. VC-TRACES provides a multi-agent framework to understand and predict how biological perturbations (drugs, gene knockouts, etc.) affect cells at a mechanistic level.
 
+
+This is the official repository for structured mechanistic reasoning traces for virtual cell reasoning in the paper titled [Towards Autonomous Mechanistic Reasoning in Virtual Cells](https://arxiv.org/abs/2604.11661).
+
 ## Dataset Overview
 
 The dataset contains **18,950 mechanistic reasoning traces** that explain:
