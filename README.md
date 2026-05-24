@@ -3,7 +3,7 @@
 A dataset of structured mechanistic reasoning traces for virtual cell reasoning. VC-TRACES provides a multi-agent framework to understand and predict how biological perturbations (drugs, gene knockouts, etc.) affect cells at a mechanistic level.
 
 
-This is the official repository for structured mechanistic reasoning traces for virtual cell reasoning in the paper titled [Towards Autonomous Mechanistic Reasoning in Virtual Cells](https://arxiv.org/abs/2604.11661).
+This is the official repository for structured mechanistic reasoning traces for virtual cell reasoning in the paper titled *Towards Autonomous Mechanistic Reasoning in Virtual Cells* (link withheld for anonymous review).
 
 ## Dataset Overview
 
@@ -20,9 +20,9 @@ Each trace includes:
 ## Installation
 
 ```bash
-# Clone the repository
-git clone https://github.com/valence-labs/VCR-Agent.git
-cd VCR-Agent
+# Clone the repository (URL withheld for anonymous review)
+git clone <ANONYMIZED_REPO_URL>
+cd <REPO_NAME>
 
 # Create virtual environment with uv
 uv sync
@@ -73,7 +73,7 @@ The structured explanations use a vocabulary of action primitives to describe me
 ## Project Structure
 
 ```
-vcreasoner/
+<repo_root>/
 ├── data/
 │   └── vc_traces.parquet    # Main dataset
 ├── notebook/
